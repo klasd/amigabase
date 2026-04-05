@@ -1,0 +1,9 @@
+[fs-uae]
+amiga_model = A500
+chip_memory = 512
+fast_memory = 0
+
+kickstart_file = ~/Documents/FS-UAE/Kickstarts/kick13.rom
+
+hard_drive_0 = .
+floppy_drive_0 = demo
